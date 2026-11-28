@@ -1,0 +1,59 @@
+/* Hotel Paradox のページ共通（プライバシーポリシー・サポート） */
+:root {
+  --bg: #f7f4ee;
+  --surface: #ffffff;
+  --text: #1d1b18;
+  --muted: #5f5a52;
+  --accent: #8a6a2f;
+  --rule: #e3dccf;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0f141b;
+    --surface: #161d26;
+    --text: #ece6da;
+    --muted: #a69f92;
+    --accent: #d8b46a;
+    --rule: #2a323d;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  padding: 24px 16px 48px;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Hiragino Sans", "Hiragino Kaku Gothic ProN", Meiryo, sans-serif;
+  line-height: 1.7;
+}
+main {
+  max-width: 720px;
+  margin: 0 auto;
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-radius: 10px;
+  padding: 28px 22px 32px;
+}
+.series {
+  margin: 0 0 4px;
+  font-size: 0.8rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+h1 { margin: 0 0 6px; font-size: 1.6rem; line-height: 1.3; }
+h2 {
+  margin: 32px 0 8px;
+  padding-top: 18px;
+  border-top: 1px solid var(--rule);
+  font-size: 1.1rem;
+}
+h3 { margin: 20px 0 6px; font-size: 1rem; }
+p, li { font-size: 0.98rem; }
+ul { padding-left: 1.3em; }
+li { margin-bottom: 6px; }
+a { color: var(--accent); overflow-wrap: anywhere; }
+.meta { margin: 0 0 20px; font-size: 0.88rem; color: var(--muted); }
+.lang { float: right; font-size: 0.88rem; }
+.note { color: var(--muted); font-size: 0.9rem; }
